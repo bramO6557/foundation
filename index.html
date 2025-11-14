@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <title>📊 Student</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/foundation-sites@6.7.5/dist/css/foundation.min.css">
+  <link rel="icon" type="image/png" href="OIP (1).webp" />
+</head>
+<body>
+
+  <div class="top-bar">
+    <div class="top-bar-left">
+      <ul class="menu">
+        <li class="menu-text"><strong>📊 Student</strong></li>
+      </ul>
+    </div>
+  </div>
+ 
+  <div class="grid-container fluid">
+    <div class="grid-x grid-margin-x">
+
+      <div class="cell small-2">
+        <ul class="vertical menu">
+          <li><a ><strong>🏠 Home</strong></a></li>
+          <li><a ><strong>📈 Statistieken</strong></a></li>
+          <li><a ><strong>📋 Tabel</strong></a></li>
+          <li><a ><strong>➕ Formulier</strong></a></li>
+        </ul>
+      </div>
+
+      <div class="cell small-10">
+
+        <div class="callout primary">
+          <h4>📈 Statistieken</h4>
+          <div class="grid-x grid-margin-x text-center">
+            <div class="cell small-4">
+              <div class="callout success ">
+                <h5><strong>Gemiddelde Score</strong></h5>
+                <p class="lead">87%</p>
+              </div>
+            </div>
+            <div class="cell small-4">
+              <div class="callout warning">
+                <h5><strong>Projecten Voltooid</strong></h5>
+                <p class="lead">12</p>
+              </div>
+            </div>
+            <div class="cell small-4">
+              <div class="callout alert">
+                <h5><strong>Actieve Mentoren</strong></h5>
+                <p class="lead">2</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="callout">
+          <h4>📋 Datapunten</h4>
+          <table class="hover">
+            <thead>
+              <tr>
+                <th>Vak</th>
+                <th>Score</th>
+                <th>Datum</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Wiskunde</td>
+                <td>92%</td>
+                <td>01-10-2025</td>
+              </tr>
+              <tr>
+                <td>Fysica</td>
+                <td>85%</td>
+                <td>15-10-2025</td>
+              </tr>
+              <tr>
+                <td>Chemie</td>
+                <td>88%</td>
+                <td>01-11-2025</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+       
+
+        <div class="callout">
+          <h4>➕ Voeg een datapunt toe</h4>
+          <form>
+            <label><strong>Vak</strong>
+              <input type="text" placeholder="Bijv. Biologie">
+            </label>
+            <label><strong>Score</strong>
+              <input type="number" placeholder="Bijv. 90">
+            </label>
+            <label><strong>Datum</strong>
+              <input type="date">
+            </label>
+            <button type="submit" class="button success expanded">✅ Toevoegen</button>
+          </form>
+        </div>
+         <div class="callout">
+          <h4>📊 Staafgrafiek: Scores per Vak</h4>
+          <div class="grid-x align-middle margin-bottom-1">
+            <div class="cell small-2"><strong>Wiskunde</strong></div>
+            <div class="cell small-10">
+              <div class="callout success" style="width:92%;">92%</div>
+            </div>
+          </div>
+          <div class="grid-x align-middle margin-bottom-1">
+            <div class="cell small-2"><strong>Fysica</strong></div>
+            <div class="cell small-10">
+              <div class="callout warning" style="width:85%;">85%</div>
+            </div>
+          </div>
+          <div class="grid-x align-middle">
+            <div class="cell small-2"><strong>Chemie</strong></div>
+            <div class="cell small-10">
+              <div class="callout alert" style="width:88%;">88%</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/foundation-sites@6.7.5/dist/js/foundation.min.js"></script>
+</body>
+</html>
